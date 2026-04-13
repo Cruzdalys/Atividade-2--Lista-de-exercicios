@@ -1,0 +1,32 @@
+body {
+              
+    background: linear-gradient(135deg, #ea66b3 0%, #764ba2 100%);          
+    min-height: 100vh;            
+    display: flex;         
+    justify-content: center;           
+    align-items: center;         
+    padding: 20px;
+    background:linear-gradient(135deg, #e28ee2 0%, #550864 100%);
+   }
+
+
+h1{
+    font-family: poppins; 
+    color: #590669;
+}
+
+button{
+    background: linear-gradient(45deg,aqua, #764ba2);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+ 
+    background: linear-gradient(45deg, #764ba2, #667eea);
+    transform: scale(1.05);
+    box-shadow: 0 6px 10px rgba(102, 126, 234, 0.6);
+}

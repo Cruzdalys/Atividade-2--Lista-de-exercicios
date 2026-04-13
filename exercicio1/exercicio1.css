@@ -1,0 +1,31 @@
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    background-color: rgb(126, 3, 138);
+    border-style: ridge;
+}
+
+
+body {
+   h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgb(100, 5, 109);
+    border-style: ridge;
+   }
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ 
+    background-color: hsl(288, 68%, 59%);
+        color: rgb(0, 0, 0);
+        text-align: center;
+        padding: 20px
+
+}
+         
+
+ 
+ 
+
+        

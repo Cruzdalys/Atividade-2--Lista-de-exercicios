@@ -1,0 +1,149 @@
+
+ 
+body {
+    background: linear-gradient(135deg, #bb28ff 0%, #e419ff 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ 
+
+.table-container {
+    width: 100%;
+    max-width: 1400px;
+    overflow-x: auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+}
+ 
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    font-size: 14px;
+}
+ 
+ 
+
+td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #d919ff;
+    color: #000000;
+    transition: all 0.3s ease;
+}
+ 
+
+tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+ 
+
+tr:hover {
+    background-color: #e3f2fd;
+    transform: scale(1.01);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+ 
+
+td:first-child {
+    font-weight: 600;
+    color: #2c3e50;
+    font-family: 'Courier New', monospace;
+    background-color: #f1f3f5;
+    border-radius: 5px 0 0 5px;
+}
+ 
+
+td:nth-child(4) {
+    color: #aa00cc;
+    font-style: italic;
+}
+ 
+
+td:nth-child(5) {
+    font-family: 'Courier New', monospace;
+    font-weight: 500;
+}
+ 
+
+td:nth-child(9) {
+    font-weight: 700;
+    text-align: center;
+}
+ 
+
+td:nth-child(9):contains("Diamante") {
+    background: linear-gradient(135deg, #8e9eab, #eef2f3);
+    color: #2c3e50;
+}
+ 
+table {
+    border: none;
+}
+ 
+
+table tr:last-child td:first-child {
+    border-bottom-left-radius: 10px;
+}
+ 
+
+.table-container::-webkit-scrollbar {
+    height: 8px;
+}
+ 
+.table-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+ 
+.table-container::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 10px;
+}
+ 
+.table-container::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #5a67d8, #6b46a0);
+}
+ 
+@media (max-width: 768px) {
+    body {
+        padding: 20px 10px;
+    }
+   
+    th, td {
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+   
+    th {
+        font-size: 11px;
+    }
+}
+ 
+td:hover {
+    background-color: #b619ff;
+    cursor: pointer;
+}
+ 
+td:last-child:empty::before {
+    content: "—";
+    color: #adb5bd;
+    font-style: italic;
+}
+ 
+
+td {
+    border-right: 10px solid #e9ecef;
+}
+ 
+td:last-child {
+    border-right: none;
+}
+ 

@@ -1,0 +1,28 @@
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    background-color: rgb(183, 101, 190);
+    border-style: ridge;
+    background:linear-gradient(135deg, #e28ee2 0%, #550864 100%);
+}
+
+body{
+    font-family: cursive;
+    background-color: #c761c7;
+ }
+
+ button{
+    background: linear-gradient(45deg,rgb(204, 0, 255), #764ba2);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(108, 52, 124, 0.4);
+    
+    transform: scale(1.05);
+    box-shadow: 0 6px 10px rgba(136, 6, 168, 0.6);
+}
+    

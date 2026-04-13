@@ -1,0 +1,17 @@
+.button {
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    transition: background-color 0.5s ease;
+    border-radius: 100px;
+}
+.button:hover {
+    background-color: red;
+    
+}
+
+body {
+    background-color: rgba(185, 134, 233, 0.795);
+
+}

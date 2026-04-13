@@ -1,0 +1,19 @@
+.menu {
+    background-color: #800299;
+    overflow: hidden;
+}
+.menu a {
+    float: left;
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+.menu a:hover {
+    background-color: #e888fc;
+    color: black;
+}
+
+body {
+    
+    background-color: rgb(58, 9, 58);
+}

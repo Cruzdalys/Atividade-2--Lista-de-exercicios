@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="exercicio18.css">
+    <title>Document</title>
+</head>
+<body>
+
+<script>
+function abrirModal() {
+    document.getElementById('modal').style.display = 'block';
+}
+function fecharModal() {
+    document.getElementById('modal').style.display = 'none';
+}
+</script>
+</head>
+<body>
+<button onclick="abrirModal()">TULIPANES</button>
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <p>De forma universal, los tulipanes representan: Su fuerte vínculo con la primavera los hace símbolo de nuevos comienzos y vida renovada. Simbolizan el amor profundo y la pasión. Son el equivalente a las rosas rojas y se usan para declarar sentimientos románticos. Representan pureza, respeto y perdón.</p>
+        <button onclick="fecharModal()">Fechar</button>
+    </div>
+</div>
+</body>
+</html>

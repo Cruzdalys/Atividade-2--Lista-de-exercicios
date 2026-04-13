@@ -1,0 +1,18 @@
+body {
+    min-height: 500px;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    background-color: rgb(135, 6, 255);
+}
+
+.caixa {
+    width: 100px;
+    height: 100px;
+    background-color: rgba(219, 48, 253, 0.856);
+    transition: all 0.5s ease;
+}
+.caixa:hover {
+    width: 150px;
+    height: 150px;
+}
